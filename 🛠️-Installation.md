@@ -1,7 +1,7 @@
 Cette page explique comment installer et exécuter le projet WorldPrivacy en local. 
 
 # 🚀 Installation du Backend
-> ## Prérequis
+> ## ⚙️ Prérequis
 > Le backend utilise PHP, SQLite et tourne via Docker.
 > Voici ce qu'il faut pour le faire tourner :
 > * Docker - Télécharger : https://www.docker.com/get-started/
@@ -24,7 +24,7 @@ Cette page explique comment installer et exécuter le projet WorldPrivacy en loc
 ***
 
 # 🔹 Frontend (Next.js)
-> ## Prérequis
+> ## ⚙️ Prérequis
 > Le frontend nécessite Node.js
 > Installer Node.js : https://nodejs.org/fr/download
 > Pour en apprendre plus sur Node.js, Next.js et React : [Découverte de Node.js, Next.js et React](https://www.youtube.com/watch?v=Z_A7ogdA_AY)

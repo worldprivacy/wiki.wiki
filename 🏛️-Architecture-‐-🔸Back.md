@@ -22,3 +22,24 @@ Le dossier **src/** suit une logique inspirée de DDD (Domain Driven Design), av
  * **Infrastructure** : Contient les implémentations et les détails techniques
     > * Api : contrôleurs 
    > * Repository : implémentations des interfaces Domain
+
+# 🗄️ Base de données
+WorldPrivacy utilisé SQLite pour la base de donnée pour une question de simplicité
+
+# 🐳 Docker
+Le backend de WorldPrivacy est conteneurisé avec Docker.
+Les fichiers du projet sont partagés avec le conteneur via des volumes pour un développement facile. Le backend utilise SQLite pour la base de données, stockée dans le conteneur ou sur volume local data/database.sqlite
+
+La stack comprend deux conteneurs : PHP-FPM et Nginx
+## php
+* Rôle : Exécute le code PHP backend
+* Version : PHP 8.3-FPM
+* Conteneur : worldprivacy-php
+
+## nginx
+* Rôle : Serveur web pour exposer le backend (Port : 8080:80)
+* Version : Nginx latest
+* Conteneur : worldprivacy-nginx
+
+
+

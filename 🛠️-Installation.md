@@ -1,31 +1,35 @@
-Cette page explique comment installer et exécuter le projet WorldPrivacy en local. 
+Le projet est séparé en deux parties :
+* Back : API permettant de récupérer les informations de la carte et des questions du quiz
+* Front : le site lui-même (interface utilisateur)
 
-# 🚀 Installation du Backend
+Cette page explique comment installer et exécuter le projet WorldPrivacy en local.
+
+# 🔸 Back
 > ## ⚙️ Prérequis
 > Le backend utilise PHP, SQLite et tourne via Docker.
-> Voici ce qu'il faut pour le faire tourner :
-> * Docker - Télécharger : https://www.docker.com/get-started/
-> * Composer (optionnel si non modif du code) - Télécharger : https://getcomposer.org/download/
+> Ce qu'il faut installer :
+> * [Docker](https://www.docker.com/get-started/)
+> * [Composer](https://getcomposer.org/download/) (optionnel si non modif du code)
 
 > ## Cloner et lancer le back
 > ```bash 
 > git clone https://github.com/worldprivacy/worldprivacy-back.git
 > cd worldprivacy-back
 > ```
-> Pour installer les dépendances et lancer le projet : 
+> Installer les dépendances et lancer le projet :
 > ```bash 
 > ./install
 > ./start
 > ```
-> Pour mieux comprendre ce qu'il se passe nous vous invitons à lire le [README](https://github.com/worldprivacy/worldprivacy-back)
+> Pour mieux comprendre ce qu’il se passe, consultez le [README du back](https://github.com/worldprivacy/worldprivacy-back)
 
 > **Accéder au back: http://localhost:8080**
 
 ***
 
-# 🔹 Frontend (Next.js)
+# 🔹 Front
 > ## ⚙️ Prérequis
-> Le frontend nécessite Node.js
+> Le frontend est fait avec Next.js et nécessite donc Node.js
 > Installer Node.js : https://nodejs.org/fr/download
 > Pour en apprendre plus sur Node.js, Next.js et React : [Découverte de Node.js, Next.js et React](https://www.youtube.com/watch?v=Z_A7ogdA_AY)
 

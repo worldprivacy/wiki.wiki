@@ -8,4 +8,5 @@
 > Notre projet s'appuie sur un jeu de donnée sur la **protection des données personnelles dans le monde** : 
 > [https://www.data.gouv.fr/datasets/protection-des-donnees-personnelles-dans-le-monde/](https://www.data.gouv.fr/datasets/protection-des-donnees-personnelles-dans-le-monde/)
 
-# Installation du projet 
+# Lancer le projet 
+Si vous voulez lancer le site 

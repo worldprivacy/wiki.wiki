@@ -14,7 +14,7 @@ Cette page décrit les structures internes du backend
 * **src** : Contient le code source
 
 # 📂 Structure du dossier src/
-Le dossier **src/** suit une logique inspirée de DDD (Domain Driven Design), avec trois couches :
+Le dossier **src/** suit une organisation de DDD (Domain Driven Design), avec trois couches :
  * **Domain** : Contient la logique métier pure
     > * Model
  * **Application** : Contient les services applicatifs

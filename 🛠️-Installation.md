@@ -29,7 +29,7 @@ Cette page explique comment installer et exécuter le projet WorldPrivacy en loc
 > Installer Node.js : https://nodejs.org/fr/download
 > Pour en apprendre plus sur Node.js, Next.js et React : [Découverte de Node.js, Next.js et React](https://www.youtube.com/watch?v=Z_A7ogdA_AY)
 
-> ## Cloner et lancer le back
+> ## Cloner et lancer le front
 > ```bash 
 > git clone https://github.com/worldprivacy/worldprivacy-front.git
 > cd worldprivacy-back

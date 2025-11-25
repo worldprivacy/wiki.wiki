@@ -8,19 +8,39 @@ Cette page explique comment installer et exécuter le projet WorldPrivacy en loc
 > * Composer (optionnel si non modif du code) - Télécharger : https://getcomposer.org/download/
 
 > ## Cloner et lancer le back
-> 1. Cloner le dépôt
 > ```bash 
 > git clone https://github.com/worldprivacy/worldprivacy-back.git
 > cd worldprivacy-back
 > ```
-> Ensuite pour lancer le projet vous pouvez suivre le README.md : https://github.com/worldprivacy/worldprivacy-back#
+> Pour installer les dépendances et lancer le projet : 
+> ```bash 
+> ./install
+> ./start
+> ```
+> Pour mieux comprendre ce qu'il se passe nous vous invitons à lire le [README](https://github.com/worldprivacy/worldprivacy-back)
 
-> **Le site tournera ensuite sur <a href="http://localhost:8080/" target="_blank">http://localhost:8080/</a>**
+> **Accéder au back: http://localhost:8080**
 
 ***
-# 🔹 Frontend (Node.js)
-> ## Prérequis> > 
-> Le frontend nécessite Node.js et npm.
-> Installer Node.js : https://nodejs.org/fr/download
 
+# 🔹 Frontend (Next.js)
+> ## Prérequis
+> Le frontend nécessite Node.js
+> Installer Node.js : https://nodejs.org/fr/download
 > Pour en apprendre plus sur Node.js, Next.js et React : [Découverte de Node.js, Next.js et React](https://www.youtube.com/watch?v=Z_A7ogdA_AY)
+
+> ## Cloner et lancer le back
+> ```bash 
+> git clone https://github.com/worldprivacy/worldprivacy-front.git
+> cd worldprivacy-back
+> cd wordlfront
+> ```
+> Vous devez ensuite installer les dépendances : 
+> ```bash 
+> npm install
+> ```
+> Puis vous pouvez lancer le projet
+> ```bash 
+> npm run dev
+> ```
+> **Accéder au front: http://localhost:3000**

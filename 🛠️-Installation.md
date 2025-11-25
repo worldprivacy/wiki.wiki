@@ -1,4 +1,3 @@
-# 🛠️ Installation
 Cette page explique comment installer et exécuter le projet WorldPrivacy en local. 
 
 # ⚙️ Prérequis

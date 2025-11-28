@@ -5,10 +5,10 @@
 
 Pour en savoir plus sur le projet, consultez les pages dédiées :
 
-* 🌍 [[Présentation du concept](https://chatgpt.com/c/Pr%C3%A9sentation%20du%20concept)](./Présentation%20du%20concept)
-* 🏛️ [[Architecture – Backend](https://chatgpt.com/c/Architecture%20-%20Back)](./Architecture%20-%20Back)
-* 🏛️ [[Architecture – Frontend](https://chatgpt.com/c/Architecture%20-%20Front)](./Architecture%20-%20Front)
-* 🛠️ [[Installation](https://chatgpt.com/c/Installation)](./Installation)
+* 🌍 [Présentation du concept](https://github.com/worldprivacy/wiki/wiki/%F0%9F%8C%8D-Pr%C3%A9sentation-du-concept)
+* 🏛️ [Architecture – Backend](https://github.com/worldprivacy/wiki/wiki/%F0%9F%8F%9B%EF%B8%8F-Architecture-%E2%80%90-%F0%9F%94%B8Back)
+* 🏛️ [Architecture – Frontend](https://github.com/worldprivacy/wiki/wiki/%F0%9F%8F%9B%EF%B8%8F-Architecture-%E2%80%90-%F0%9F%94%B9Front)
+* 🛠️ [Installation](https://github.com/worldprivacy/wiki/wiki/%F0%9F%9B%A0%EF%B8%8F-Installation)
 
 ---
 

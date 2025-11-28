@@ -21,7 +21,7 @@ Le dossier **src/** suit une organisation de DDD (Domain Driven Design), avec tr
     > * Service
  * **Infrastructure** : Contient les implémentations et les détails techniques
     > * Api : contrôleurs 
-   > * Repository : implémentations des interfaces Domain
+   > * Repository : pour lier avec la bdd
 
 # 🗄️ Base de données
 WorldPrivacy utilisé SQLite pour la base de donnée pour une question de simplicité

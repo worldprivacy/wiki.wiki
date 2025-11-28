@@ -1,5 +1,3 @@
-# 🌍 Présentation du concept – WorldPrivacy
-
 **WorldPrivacy** est une plateforme visant à sensibiliser les utilisateurs à la protection des données personnelles dans le monde.
 Le site centralise des informations fiables et accessibles, tout en offrant une navigation **interactive et pédagogique**.
 

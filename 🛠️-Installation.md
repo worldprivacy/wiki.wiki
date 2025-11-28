@@ -8,7 +8,7 @@ Cette page explique comment installer et exécuter le projet WorldPrivacy en loc
 > ## ⚙️ Prérequis
 > Le backend utilise PHP, SQLite et tourne via Docker.
 > Ce qu'il faut installer :
-> * <a href="https://www.docker.com/get-started/" target="_blank">Docker</a>
+> * [Docker](https://www.docker.com/get-started/)
 > * [Composer](https://getcomposer.org/download/) (optionnel si non modif du code)
 
 > ## Cloner et lancer le back
